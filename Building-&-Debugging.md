@@ -1,8 +1,8 @@
 # Prerequisites
-**`SpectabisNext`:**
+**SpectabisNext:**
 - `.NET Core 3.1 SDK & Runtime`
  
-**`SpectabisService`:**
+**SpectabisService:**
 - `.NET Core 3.0 SDK & Runtime`
 - [`azure-functions-core-tools`](https://www.npmjs.com/package/azure-functions-core-tools)
 
