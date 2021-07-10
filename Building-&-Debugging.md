@@ -1,9 +1,9 @@
 # Prerequisites
 **SpectabisNext:**
-- `.NET Core 3.1 SDK & Runtime`
+- `dotnet SDK` (Core 3.1 & 5.0)
  
 **SpectabisService:**
-- `.NET Core 3.0 SDK & Runtime`
+- `.NET Core 3.1 SDK`
 - [`azure-functions-core-tools`](https://www.npmjs.com/package/azure-functions-core-tools)
 
 # Locally Testing API Service
